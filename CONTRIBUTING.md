@@ -1,5 +1,7 @@
 # Contributing to CheckMVP
 
+> CheckMVP is discontinued, so new issues and pull requests may not get a reply. The setup steps below are here for anyone who wants to run or fork it.
+
 First off, thank you for considering contributing to CheckMVP! 🎉
 
 We built this tool to help founders, and we're excited that you want to help make it even better. Here's how you can contribute.
@@ -105,7 +107,7 @@ We love new ideas! Before coding:
 ## Need Help?
 
 - Open an issue with `question` label
-- Reach out on [Twitter (X)](https://twitter.com/itmistakes_com)
+- Reach out on [X](https://x.com/alexkadyrovcom)
 - Check our [documentation](./Documentation/)
 
 ## License
