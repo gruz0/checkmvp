@@ -1,4 +1,8 @@
-# Hey there, future founder! 👋
+# CheckMVP
+
+> **CheckMVP is discontinued.** The hosted version is offline, and I no longer develop it. The code stays here under the MIT License. [Read why I shut it down](https://alexkadyrov.com/case-studies/checkmvp-ai-helper).
+
+## Hey there, future founder! 👋
 
 Ever wished you had a co-founder to bounce ideas off of? That's exactly why we built CheckMVP - your free AI-powered companion that helps validate your startup ideas.
 
@@ -32,7 +36,7 @@ Think of CheckMVP as your unofficial co-founder who's available 24/7 to:
 
 Yes, you read that right! CheckMVP is:
 
-- 100% free to use
+- Free to use and run yourself
 - Open source (check out our [GitHub repo](https://github.com/gruz0/checkmvp))
 - Built by founders, for founders
 
@@ -42,28 +46,16 @@ Yes, you read that right! CheckMVP is:
 
 ![Actionable Insights](./screenshots/checkmvp-screenshot-02.png)
 
-## Let's Build Together
+## Run It Yourself
 
-We're building this tool in public and would love your input! Whether you:
+The setup steps are in the [contributing guidelines](CONTRIBUTING.md). You'll need your own OpenAI API key. The dependencies are no longer updated, so update them before you put it online.
 
-- Have feedback about your experience
-- Want to contribute to the codebase
-- Just want to chat about your startup idea
-
-Reach out on [Twitter (X)](https://twitter.com/itmistakes_com) or open an issue here on GitHub. We're always excited to help fellow founders!
-
-## Ready to Validate Your Idea?
-
-Head over to [checkmvp.com](https://checkmvp.com/) and let's turn your idea into reality! 🚀
-
-## Contributing
-
-Found a bug? Have a feature in mind? We welcome all contributions! Check out our [contributing guidelines](CONTRIBUTING.md) to get started.
+Want to take it further? Fork it. For questions, find me on [X](https://x.com/alexkadyrovcom).
 
 ## License
 
 CheckMVP is open source under the [MIT License](LICENSE). Use it, modify it, share it - we're just happy to help!
 
----
+## Author
 
-Remember: Every successful startup started with someone like you, wondering if their idea could work. Let's find out together! 💪
+Alex Kadyrov ([alexkadyrov.com](https://alexkadyrov.com))
